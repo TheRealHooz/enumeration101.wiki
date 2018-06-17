@@ -4,10 +4,10 @@
 
 Well hooz what can I expected to find during this enumeration phase? 
  When enumerating you are searching for artifacts to use in your exploitation phase of the pen test. These artifacts are generally going to consist of the following:
-_Ports/Services_
-_Banner grabbing_
-_SNMP/DNS information_
-_Network topology/routing tables/ip tables_
+* _Ports/Services_
+*  _Banner grabbing_
+* _SNMP/DNS information_
+* _Network topology/routing tables/ip tables_
 _Hostnames/usernames/groupnames_
 _______________
 
