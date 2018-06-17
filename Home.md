@@ -1,1 +1,1 @@
-Welcome to the enumeration101 wiki! 
+# Welcome to the enumeration101! Here you will (hopefully) learn about enumeration and the different techniques used to enumerate different ports and services. This isn't for the advanced pentester but rather n00bs looking to get a foothold and to serve as a quick cheat sheet for commands when performing a pentest.
